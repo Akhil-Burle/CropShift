@@ -1,0 +1,75 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# Runtime and process files
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.pid
+*.pid.lock
+
+# Caches and temporary files
+.cache/
+.eslintcache
+.parcel-cache/
+.sass-cache/
+.vite/
+tmp/
+temp/
+*.tmp
+
+# Test and tool outputs
+.nyc_output/
+playwright-report/
+test-results/
+
+# Framework-specific
+.next/
+.nuxt/
+.svelte-kit/
+.vercel/
+
+# Package manager and workspace metadata
+.pnpm-store/
+
+# Editor/IDE files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/*.code-snippets
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archives and local dumps
+*.zip
+*.tar
+*.tgz
+*.gz
+*.rar
+*.7z
+*.bak
+*.old
+*.orig
